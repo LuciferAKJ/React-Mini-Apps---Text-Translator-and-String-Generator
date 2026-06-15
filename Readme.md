@@ -110,14 +110,6 @@ Used for:
 
 ---
 
-## Author
-
-Your Name
-
-GitHub: https://github.com/LuciferAKJ
-
----
-
 ## License
 
 This project is created for educational and internship purposes.
