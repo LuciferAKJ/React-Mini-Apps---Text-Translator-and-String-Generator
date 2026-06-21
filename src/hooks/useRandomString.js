@@ -1,28 +1,21 @@
 import { useState, useCallback, useEffect } from "react";
-
-/**
- * useRandomString
- * Demonstrates useState, useCallback, and useEffect as required.
- */
 export function useRandomString({
   length = 16,
   includeUppercase = true,
   includeLowercase = true,
   includeNumbers = true,
   includeSymbols = false,
-  autoRefreshSeconds = 0,   // 0 = disabled
+  autoRefreshSeconds = 0,   
 } = {}) {
   const [string, setString] = useState("");
-  const [history, setHistory] = useState([]);   // useState — tracks past strings
-
-  // ── Build charset ──────────────────────────────────────────────────────────
-  const buildCharset = useCallback(() => {           // useCallback — stable ref
+  const [history, setHistory] = useState([]);  
+  const buildCharset = useCallback(() => {
     let charset = "";
     if (includeUppercase) charset += "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     if (includeLowercase) charset += "abcdefghijklmnopqrstuvwxyz";
     if (includeNumbers)   charset += "0123456789";
     if (includeSymbols)   charset += "!@#$%^&*()-_=+[]{}|;:,.<>?";
-    return charset || "abcdefghijklmnopqrstuvwxyz"; // fallback
+    return charset || "abcdefghijklmnopqrstuvwxyz"; 
   }, [includeUppercase, includeLowercase, includeNumbers, includeSymbols]);
 
   const generate = useCallback(() => {              

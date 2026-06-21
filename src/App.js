@@ -34,7 +34,7 @@ function Navbar() {
       style={{ background: "rgba(10,10,15,0.85)", backdropFilter: "blur(12px)", borderColor: "var(--border)" }}
     >
       <span className="font-display font-bold text-lg text-white mr-6 tracking-tight shrink-0">
-        <span className="text-violet-400">Slab</span><span className="text-cyan-400">1</span>
+        <span className="text-violet-400">React</span><span className="text-cyan-400">On</span>
       </span>
       {NAV.map((n) => (
         <NavLink key={n.to} to={n.to} end={n.end} className={linkClass}>{n.label}</NavLink>

@@ -17,7 +17,7 @@ export default function Home() {
       <div className="mb-12 text-center">
         <p className="text-xs font-mono tracking-widest text-violet-400 uppercase mb-3">Personal Project</p>
         <h1 className="font-display text-5xl font-extrabold text-white mb-4">
-          Slab<span className="text-violet-400">1</span>
+          React Mini<span className="text-violet-400">Apps</span>
         </h1>
         <p className="text-slate-400 text-lg max-w-lg mx-auto">
           A growing collection of small React apps — each one built to learn a specific skill.
