@@ -8,6 +8,10 @@ import MovieSearch from "./pages/MovieSearch";
 import GithubViewer from "./pages/GithubViewer";
 import CryptoTracker from "./pages/CryptoTracker";
 import CurrencyConverter from "./pages/CurrencyConverter";
+import QrGenerator from "./pages/QrGenerator";
+import PasswordChecker from "./pages/PasswordChecker";
+import TypingTest from "./pages/TypingTest";
+import ColorPalette from "./pages/ColorPalette";
 
 const NAV = [
   { to: "/", label: "Home", end: true },
@@ -18,6 +22,10 @@ const NAV = [
   { to: "/github", label: "GitHub" },
   { to: "/crypto", label: "Crypto" },
   { to: "/currency", label: "Currency" },
+  { to: "/qr", label: "QR Code" },
+  { to: "/password", label: "Password" },
+  { to: "/typing", label: "Typing" },
+  { to: "/colors", label: "Colors" },
 ];
 
 function Navbar() {
@@ -34,7 +42,7 @@ function Navbar() {
       style={{ background: "rgba(10,10,15,0.85)", backdropFilter: "blur(12px)", borderColor: "var(--border)" }}
     >
       <span className="font-display font-bold text-lg text-white mr-6 tracking-tight shrink-0">
-        <span className="text-violet-400">React</span><span className="text-cyan-400">On</span>
+        <span className="text-violet-400">Slab</span><span className="text-cyan-400">1</span>
       </span>
       {NAV.map((n) => (
         <NavLink key={n.to} to={n.to} end={n.end} className={linkClass}>{n.label}</NavLink>
@@ -58,6 +66,10 @@ export default function App() {
             <Route path="/github" element={<GithubViewer />} />
             <Route path="/crypto" element={<CryptoTracker />} />
             <Route path="/currency" element={<CurrencyConverter />} />
+            <Route path="/qr" element={<QrGenerator />} />
+            <Route path="/password" element={<PasswordChecker />} />
+            <Route path="/typing" element={<TypingTest />} />
+            <Route path="/colors" element={<ColorPalette />} />
           </Routes>
         </main>
       </div>
