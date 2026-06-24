@@ -12,6 +12,7 @@ import QrGenerator from "./pages/QrGenerator";
 import PasswordChecker from "./pages/PasswordChecker";
 import TypingTest from "./pages/TypingTest";
 import ColorPalette from "./pages/ColorPalette";
+import UnitConverter from "./pages/UnitConverter";
 
 const NAV = [
   { to: "/", label: "Home", end: true },
@@ -26,6 +27,7 @@ const NAV = [
   { to: "/password", label: "Password" },
   { to: "/typing", label: "Typing" },
   { to: "/colors", label: "Colors" },
+  { to: "/units", label: "Units" },
 ];
 
 function Navbar() {
@@ -42,7 +44,7 @@ function Navbar() {
       style={{ background: "rgba(10,10,15,0.85)", backdropFilter: "blur(12px)", borderColor: "var(--border)" }}
     >
       <span className="font-display font-bold text-lg text-white mr-6 tracking-tight shrink-0">
-        <span className="text-violet-400">Slab</span><span className="text-cyan-400">1</span>
+        <span className="text-violet-400">React</span><span className="text-cyan-400">On</span>
       </span>
       {NAV.map((n) => (
         <NavLink key={n.to} to={n.to} end={n.end} className={linkClass}>{n.label}</NavLink>
@@ -70,6 +72,7 @@ export default function App() {
             <Route path="/password" element={<PasswordChecker />} />
             <Route path="/typing" element={<TypingTest />} />
             <Route path="/colors" element={<ColorPalette />} />
+            <Route path="/units" element={<UnitConverter />} />
           </Routes>
         </main>
       </div>
